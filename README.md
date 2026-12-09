@@ -3,6 +3,14 @@
 A self-contained interactive guide to choosing and interpreting satellite methane
 data for coal mines. Built for Ember's coal mine methane programme.
 
+## Owner
+
+| Role | Person |
+| :-- | :-- |
+| Owner | Adomas |
+| Backup | Carla Brown |
+| Team | Coal Mine Methane (CMM) |
+
 ## Publish on GitHub Pages
 
 1. Create a new repository (e.g. `satellite-playbook`) and upload the contents
