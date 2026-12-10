@@ -11,7 +11,7 @@ data for coal mines. Built for Ember's coal mine methane programme.
 | Backup | Carla Brown |
 | Team | Coal Mine Methane (CMM) |
 
-**Methodology, sources & licences:** [methodology.html](methodology.html) —
+##Methodology, sources & licences [methodology.html](methodology.html) —
 Methodology for how the cases, asset extracts and country
 chart were prepared, all credits and licences, and the AI disclosure. 
 It is linked from inside the tool (filter rail and every case briefing) as well
