@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology &amp; sources — Coal Mine Methane Satellite Playbook</title>
+<meta name="description" content="How the Coal Mine Methane Satellite Playbook's practice cases, asset extracts and country comparison were prepared, with sources, licences and AI disclosure.">
+<meta name="theme-color" content="#192238">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+:root{--ink:#414F6F;--panel:#192238;--line:#626E88;--text:#FFFFFF;--muted:#B0B7C6;
+  --track:#37A6E6;--yellow:#FFC400;--good:#13CE74}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--panel);color:var(--text);font-family:'Poppins',sans-serif;font-weight:400;
+  font-size:14.5px;line-height:1.65}
+.wrap{max-width:780px;margin:0 auto;padding:42px 22px 80px}
+.tag{display:inline-block;background:var(--yellow);color:#192238;font-weight:600;font-size:11px;
+  padding:3px 9px;margin-left:10px;vertical-align:middle}
+h1{font-size:26px;font-weight:600;line-height:1.3;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:34px}
+h2{font-size:17px;font-weight:600;margin:38px 0 4px;padding-top:18px;border-top:1px solid var(--line)}
+p,li{color:var(--muted);margin:10px 0}
+b,strong{color:var(--text);font-weight:600}
+ul{padding-left:20px}
+a{color:var(--track);text-decoration:none}
+a:hover{text-decoration:underline}
+.note{border-left:2px solid var(--yellow);padding:2px 0 2px 12px;margin:14px 0}
+.back{display:inline-block;margin-bottom:26px;font-size:13px}
+.credit-list li{margin:7px 0}
+footer{margin-top:50px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="index.html">← Back to the Playbook</a>
+<h1>Methodology &amp; sources<span class="tag">BETA</span></h1>
+<p class="sub">How the Coal Mine Methane Satellite Playbook's practice cases, asset extracts and country comparison were prepared — and where every number comes from.</p>
+
+<h2>What this tool is</h2>
+<p>The Playbook is a free, interactive guide from <b>Ember</b> for analysts, journalists and regulators working with satellite methane data on coal mines. It teaches method: how to choose a satellite for a task, and how to trace a detected plume to a likely source. It is a beta published under Ember Labs, where we openly test tools co-created with AI — expect rough edges, and please tell us about them.</p>
+<p class="note"><b>The tool shows data; it makes no claims.</b> Where published studies differ from national reports, that is the studies' finding, attributed to them. Nothing in the Playbook asserts that any country, company or site has misreported anything.</p>
+
+<h2>How the practice cases were chosen</h2>
+<p>The eleven Try-Me cases replay <b>real, published methane detections</b> from the <a href="https://data.carbonmapper.org" target="_blank" rel="noopener noreferrer">Carbon Mapper open data portal</a> — scenes from the Tanager-1 satellite (Carbon Mapper / Planet Labs PBC) and the EMIT instrument (NASA JPL, on the International Space Station). The plume images shown are the portal's published visual plume products, placed at their true coordinates; each case's emission rate, uncertainty, detection time and wind come from the portal's plume metadata for that detection.</p>
+<p>Cases were selected by hand to span the situations an analyst actually meets:</p>
+<ul>
+<li>geographic spread — six continents, from high latitudes to the tropics;</li>
+<li>a mix of source types — drainage stations, ventilation shafts, surface workings;</li>
+<li>a range of difficulty — single clear point sources, clusters, facility-scale scenes;</li>
+<li>deliberate <b>"gap" cases</b>, where the public asset layer has nothing mapped near the plume, because knowing what to do then is part of the method.</li>
+</ul>
+<p class="note"><b>Training exercises, not findings.</b> The cases exist so users can practise attribution on real data. Site and operator identifications reached inside an exercise are practice material — they are not Ember attributions, and the Playbook publishes no findings about any facility. Where a case cites an external identification (for example from Global Energy Monitor), it is attributed to that source.</p>
+
+<h2>How the asset extracts were prepared</h2>
+<p>Mine locations, boundaries and methane-source points come from <b>Global Energy Monitor's Global Coal Mine Tracker</b> (Coal Mine Boundaries and Methane Sources, version 1.0.2, May 2026), used under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. For each case, the dataset was clipped to the scene around the detection and is shown as published — nothing was added, moved or removed. Where the extract is empty, that is what the dataset contains for that area; coverage gaps are a property of global asset data, not evidence about a site.</p>
+
+<h2>How the country comparison was prepared</h2>
+<p>The reported-vs-satellite chart places two kinds of figures side by side for 51 countries:</p>
+<ul>
+<li><b>Reported</b> — coal mine methane from each country's UNFCCC-based inventory, as compiled by each study. Report vintages vary by country (from 2000 to 2021); the tool shows the report year wherever it differs materially from the satellite estimate's period.</li>
+<li><b>Satellite</b> — country-level estimates from three peer-reviewed studies: <b>Worden et&nbsp;al. (2022)</b>, <b>Shen et&nbsp;al. (2023)</b> and <b>East et&nbsp;al. (2025)</b>, each shown with its published uncertainty (±1σ, 2.5–97.5th percentile, and inversion-ensemble range respectively). Full citations are in the tool's Related studies list.</li>
+</ul>
+<p>Values were transcribed from the studies' published tables and data files and checked against the papers. A country is included if at least one of the three studies gives it a nonzero coal methane estimate. The two kinds of figures measure differently — bottom-up accounting versus atmospheric observation — and can legitimately differ for reasons of vintage, method and coverage; the tool's per-country notes carry each study's own caveats.</p>
+
+<h2>Sources &amp; licences</h2>
+<ul class="credit-list">
+<li><b>Plume detections and metadata</b> — © Carbon Mapper / Planet Labs PBC (Tanager-1) and NASA JPL (EMIT), via the Carbon Mapper open data portal, used under its data policy. Plume imagery shown is the portal's published visual product.</li>
+<li><b>Mine asset data</b> — Global Energy Monitor, Global Coal Mine Tracker (Coal Mine Boundaries and Methane Sources v1.0.2, May 2026), CC BY 4.0. One case's real-world resolution is documented by GEM's Global Methane Emitters Tracker.</li>
+<li><b>Country estimates</b> — Worden et al. (2022); Shen et al. (2023); East et al. (2025). Reported figures are UNFCCC-based inventories as compiled by those studies.</li>
+<li><b>Satellite basemap imagery</b> — © Esri — Maxar, Earthstar Geographics, and the GIS User Community (Esri World Imagery).</li>
+<li><b>Streets, labels and reference layers</b> — © Esri and contributors (Esri World Street Map and reference services).</li>
+</ul>
+
+<h2>Disclosure of AI use</h2>
+<p>Front-end designed with AI. Data and methodology curated and verified by humans.</p>
+<p>As per Ember's AI use policy, responsibility for the quality and accuracy of the output lies with the author.</p>
+
+<h2>Feedback and collaboration</h2>
+<p>The Playbook is a beta. If something is wrong, confusing or missing — or if you are investigating coal mine methane and want to go deeper on a specific mine or region — contact <a href="https://ember-energy.org/focus-areas/coal-mine-methane/" target="_blank" rel="noopener noreferrer">Ember's coal mine methane team</a>.</p>
+
+<footer>Coal Mine Methane Satellite Playbook (beta) · Ember Labs · This page describes the tool as of December 2026.</footer>
+</div>
+</body>
+</html>
