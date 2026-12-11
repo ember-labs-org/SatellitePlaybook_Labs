@@ -11,27 +11,20 @@ data for coal mines. Built for Ember's coal mine methane programme.
 | Backup | Carla Brown |
 | Team | Coal Mine Methane (CMM) |
 
-## Methodology, sources & licences [methodology.html](methodology.html) —
-Methodology for how the cases, asset extracts and country
-chart were prepared, all credits and licences, and the AI disclosure. 
-It is linked from inside the tool (filter rail and every case briefing) as well
+## Methodology, sources and licences
 
-## Publish on GitHub Pages
+[methodology.html](methodology.html) explains how the cases, asset extracts and country
+chart were prepared, and lists all credits and licences and the AI disclosure.
+It is linked from inside the tool (the filter rail and every case briefing).
 
-1. Create a new repository (e.g. `satellite-playbook`) and upload the contents
-   of this folder (`index.html`, `.nojekyll`, `README.md`).
-2. In the repository: **Settings → Pages → Build and deployment**
-   - Source: *Deploy from a branch*
-   - Branch: `main`, folder `/ (root)` → **Save**
-3. Wait ~1 minute. The app is live at
-   `https://<username>.github.io/<repository>/`
+## How it's published
 
-To update: replace `index.html` with a newer build and commit.
+The tool is served by GitHub Pages from the `main` branch of this repository
+(root folder), and embedded on the Ember Labs website.
 
-### Custom domain (optional)
-Add a `CNAME` DNS record pointing e.g. `playbook.ember-energy.org` to
-`<username>.github.io`, then enter that domain in the Pages settings.
-GitHub issues the HTTPS certificate automatically.
+To update it: rebuild `index.html` from `src/` (see `src/BUILDING.md`) and commit
+it to `main`. The live tool updates a minute or two later, and the deployment is
+logged by `.github/workflows/deploy-alert.yml`.
 
 ## Notes
 - Everything is client-side; there is no backend. Map tiles load directly
